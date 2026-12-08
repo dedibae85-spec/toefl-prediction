@@ -35,12 +35,20 @@ const TOEFL_EXAM_DATA = {
           "Continue listening to Part A short conversations for Questions 21–30."
       },
       {
-        id: "audio-31-38",
-        label: "Part B — Longer Conversations (Questions 31–38)",
-        range: [31, 38],
-        driveId: "1Elnw-lzY3svw7YEeO60cKWQdh6pCusL8",
+        id: "audio-31-34",
+        label: "Part B — Longer Conversation 1 (Questions 31–34)",
+        range: [31, 34],
+        driveId: "1M347DAGC9Gl2XqPKpx_m74z51rcTUu8t",
         instruction:
           "Part B Directions: In this part of the test, you will hear longer conversations. After each conversation, you will hear several questions. The conversations and questions will not be repeated. Choose the best answer."
+      },
+      {
+        id: "audio-35-38",
+        label: "Part B — Longer Conversation 2 (Questions 35–38)",
+        range: [35, 38],
+        driveId: "1Elnw-lzY3svw7YEeO60cKWQdh6pCusL8",
+        instruction:
+          "Listen to the second longer conversation in Part B for Questions 35–38."
       },
       {
         id: "audio-39-42",
