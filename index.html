@@ -2,139 +2,718 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Pendaftaran Resmi TOEFL PBT Prediction Test — Universal London English School (ULES)</title>
-  <meta name="description" content="Portal Pendaftaran Resmi TOEFL PBT Prediction Test - Universal London English School (ULES), Palopo." />
-
-  <!-- Open Graph / Preview WhatsApp & Media Sosial -->
-  <meta property="og:title" content="Pendaftaran Resmi TOEFL PBT Prediction Test — ULES" />
-  <meta property="og:description" content="Formulir pendaftaran resmi TOEFL PBT Prediction Test Universal London English School (ULES). Izin Kemenkumham & NPSN K5668905." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://toefl.dedibae.my.id/" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOEFL PBT Prediction Test | Universal London English School (ULES)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <script src="./questions.js"></script>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background-color: #102A43;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-
-    /* Layar Loading Awal Sebelum Iframe Selesai Dimuat */
-    #loader {
-      position: fixed;
-      inset: 0;
-      z-index: 20;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(135deg, #0B192C 0%, #1B365D 100%);
-      color: #FFFFFF;
-      text-align: center;
-      padding: 24px;
-      transition: opacity 0.4s ease, visibility 0.4s ease;
-    }
-
-    #loader.hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-
-    .spinner {
-      width: 44px;
-      height: 44px;
-      border: 4px solid rgba(212, 175, 55, 0.25);
-      border-top-color: #D4AF37;
-      border-radius: 50%;
-      animation: spin 0.9s linear infinite;
-      margin-bottom: 18px;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .loader-title {
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      color: #FFFFFF;
-      margin-bottom: 6px;
-    }
-
-    .loader-sub {
-      font-size: 13px;
-      color: #D9E2EC;
-      margin-bottom: 20px;
-    }
-
-    .fallback-link {
-      font-size: 12px;
-      color: #E2C044;
-      text-decoration: underline;
-      opacity: 0.9;
-    }
-
-    /* Frame Utama Layar Penuh */
-    #appFrame {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: none;
-      display: block;
-      background-color: #F0F4F8;
-    }
+    body { font-family: 'Inter', sans-serif; }
+    .passage-font { font-family: 'Merriweather', Georgia, serif; }
+    u { text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 600; }
   </style>
 </head>
-<body>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
 
-  <!-- Indikator Loading -->
-  <div id="loader">
-    <div class="spinner"></div>
-    <div class="loader-title">UNIVERSAL LONDON ENGLISH SCHOOL (ULES)</div>
-    <div class="loader-sub">Memuat Formulir Pendaftaran TOEFL PBT Prediction Test...</div>
-    <a
-      class="fallback-link"
-      href="https://script.google.com/macros/s/AKfycbz3Jgfm_bbrSsm92qWK9GyeYJIaQug3DxcNoW3msUAqIqivlEijo-4lioUGFlEa1PUl/exec"
-      rel="noopener noreferrer"
-    >
-      Klik di sini jika halaman tidak terbuka otomatis
-    </a>
-  </div>
-
-  <!-- Embed Google Apps Script Web App -->
-  <iframe
-    id="appFrame"
-    src="https://script.google.com/macros/s/AKfycbz3Jgfm_bbrSsm92qWK9GyeYJIaQug3DxcNoW3msUAqIqivlEijo-4lioUGFlEa1PUl/exec"
-    title="Formulir Pendaftaran TOEFL PBT Prediction Test - ULES"
-    allow="clipboard-write"
-    loading="eager"
-  ></iframe>
-
+  <!-- KONFIGURASI URL WEB APP APPS SCRIPT -->
   <script>
-    (function () {
-      const loader = document.getElementById('loader');
-      const frame = document.getElementById('appFrame');
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx108Tv5OJ6iY0MXXHuNzOym8To6_xoABjHBNW2l1ghwBDIQjpF-4ObCp3YXquV0FhM/exec";
+  </script>
 
-      function hideLoader() {
-        loader.classList.add('hidden');
+  <!-- HEADER UTAMA -->
+  <header class="bg-[#0F1E3D] text-white border-b-4 border-[#D4AF37] sticky top-0 z-40 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <p class="text-[11px] uppercase tracking-widest text-[#D4AF37] font-bold">Universal London English School (ULES)</p>
+        <h1 class="text-base md:text-lg font-extrabold tracking-tight">TOEFL® PBT Prediction Test Portal</h1>
+      </div>
+      <div id="examHeaderStatus" class="hidden items-center gap-4">
+        <div class="text-right hidden sm:block">
+          <p id="headerParticipantName" class="text-xs font-bold text-white"></p>
+          <p id="headerParticipantReg" class="text-[11px] text-slate-300"></p>
+        </div>
+        <div class="bg-slate-900/90 border border-[#D4AF37] px-3.5 py-1.5 rounded-lg text-center">
+          <p class="text-[10px] uppercase tracking-wider text-slate-300">Sisa Waktu Sesi</p>
+          <p id="timerDisplay" class="text-lg font-mono font-extrabold text-[#D4AF37]">35:00</p>
+        </div>
+      </div>
+      <a id="backToPortfolioLink" href="https://dedibae.my.id" class="text-xs text-slate-300 hover:text-white underline">
+        ← Kembali ke dedibae.my.id
+      </a>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 1: PORTAL DEPAN (PENDAFTARAN & MASUK RUANG UJIAN)    -->
+  <!-- ========================================================= -->
+  <main id="portalView" class="flex-1 max-w-4xl w-full mx-auto px-4 py-8">
+    <!-- Tab Switcher -->
+    <div class="grid grid-cols-2 bg-white p-1.5 rounded-xl shadow-sm border border-slate-200 mb-6">
+      <button id="tabBtnReg" onclick="switchPortalTab('register')" class="py-3 px-4 rounded-lg text-sm font-bold transition bg-[#0F1E3D] text-white shadow">
+        1. Pendaftaran Peserta Baru
+      </button>
+      <button id="tabBtnExam" onclick="switchPortalTab('exam')" class="py-3 px-4 rounded-lg text-sm font-bold transition text-slate-600 hover:text-slate-900">
+        2. Masuk Ruang Ujian (Full Test)
+      </button>
+    </div>
+
+    <!-- PANEL A: FORM PENDAFTARAN PESERTA -->
+    <section id="registerPanel" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-[#0F1E3D] to-[#1E3A8A] p-6 text-white">
+        <h2 class="text-xl font-bold">Formulir Pendaftaran TOEFL PBT Prediction Test</h2>
+        <p class="text-xs text-blue-100 mt-1">Pilih sesi jadwal yang tersedia, lengkapi biodata untuk pencetakan sertifikat, dan lakukan konfirmasi pembayaran.</p>
+      </div>
+
+      <!-- Info Biaya & Rekening -->
+      <div class="bg-amber-50 border-b border-amber-200 px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-800">Biaya Resmi Tes & Rekening Pembayaran</p>
+          <p class="text-sm font-bold text-slate-900 mt-0.5"><span id="displayBiaya">Rp. 250.000,- / Peserta</span> • <span id="displayBank">Bank BRI</span></p>
+          <p class="text-xs text-slate-700">No. Rek: <strong id="displayNoRek" class="font-mono text-sm">803001001639536</strong> a.n. <strong id="displayAtasNama">DEDI</strong></p>
+        </div>
+        <button type="button" onclick="copyRekening(this)" class="px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold rounded-lg transition self-start sm:self-center">
+          Salin No. Rekening
+        </button>
+      </div>
+
+      <form id="regForm" onsubmit="handleRegisterSubmit(event)" class="p-6 space-y-4">
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Lengkap (Sesuai Sertifikat) *</label>
+            <input type="text" id="regNama" required placeholder="Contoh: Andi Muhammad Rizal, S.Pd." class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Tempat, Tanggal Lahir *</label>
+            <input type="text" id="regTtl" required placeholder="Contoh: Palopo, 14 Agustus 2002" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">NIK / NIM / Nomor Paspor *</label>
+            <input type="text" id="regNik" required placeholder="Nomor identitas untuk sertifikat" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Nomor WhatsApp Aktif *</label>
+            <input type="tel" id="regWa" required placeholder="Contoh: 085255889883" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Alamat Email Aktif *</label>
+            <input type="email" id="regEmail" required placeholder="nama@email.com" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Asal Instansi / Universitas *</label>
+            <input type="text" id="regInstansi" required placeholder="Contoh: Universitas Muhammadiyah Palopo" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Pilihan Jadwal & Sesi Tes *</label>
+          <select id="regJadwal" required class="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-blue-600 focus:outline-none">
+            <option value="">Memuat jadwal sesi dari server...</option>
+          </select>
+        </div>
+
+        <button type="submit" id="btnSubmitReg" class="w-full py-3.5 bg-[#0F1E3D] hover:bg-blue-900 text-white font-bold text-sm rounded-xl transition shadow">
+          Daftar & Dapatkan Nomor Registrasi
+        </button>
+      </form>
+
+      <!-- Kotak Sukses Pendaftaran -->
+      <div id="regSuccessBox" class="hidden p-6 bg-emerald-50 border-t border-emerald-200 space-y-4">
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold shrink-0">✓</div>
+          <div>
+            <h3 class="text-base font-extrabold text-emerald-900">Pendaftaran Berhasil Tercatat!</h3>
+            <p class="text-xs text-emerald-800 mt-0.5">Simpan Nomor Registrasi di bawah ini sebagai <strong>Token Akses Ruang Ujian</strong> setelah pembayaran diverifikasi admin.</p>
+          </div>
+        </div>
+        <div class="bg-white p-4 rounded-xl border border-emerald-200 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p class="text-[11px] uppercase text-slate-500 font-semibold">Nomor Registrasi / Token Ujian Anda</p>
+            <p id="successRegNo" class="text-2xl font-mono font-extrabold text-[#0F1E3D]">ULES-2026-001</p>
+          </div>
+          <a id="btnConfirmWa" href="#" target="_blank" rel="noopener noreferrer" class="px-5 py-3 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg transition shadow">
+            Kirim Bukti Bayar via WhatsApp →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL B: LOGIN MASUK RUANG UJIAN -->
+    <section id="examLoginPanel" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-[#0F1E3D] to-[#1E3A8A] p-6 text-white">
+        <h2 class="text-xl font-bold">Akses Ruang Ujian Full Test TOEFL® PBT Prediction</h2>
+        <p class="text-xs text-blue-100 mt-1">Masukkan Nomor Registrasi Anda yang telah terverifikasi Lunas oleh Admin ULES.</p>
+      </div>
+
+      <div class="p-6 space-y-6">
+        <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 text-xs text-blue-950 space-y-1.5">
+          <p class="font-bold">Struktur & Ketentuan Ujian (Total Waktu: 115 Menit):</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Section 1 — Listening Comprehension:</strong> 50 soal (35 menit). Audio setiap bagian hanya dapat diputar <strong>1 kali</strong>.</li>
+            <li><strong>Section 2 — Structure & Written Expression:</strong> 40 soal (25 menit).</li>
+            <li><strong>Section 3 — Reading Comprehension:</strong> 50 soal (55 menit).</li>
+            <li>Pastikan koneksi internet stabil dan gunakan headset/speaker yang jernih sebelum memulai.</li>
+          </ul>
+        </div>
+
+        <form onsubmit="handleVerifyToken(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Nomor Registrasi / Token Ujian *</label>
+            <input type="text" id="inputTokenReg" required placeholder="Contoh: ULES-2026-001" class="w-full px-4 py-3 border border-slate-300 rounded-xl text-base font-mono uppercase focus:ring-2 focus:ring-blue-600 focus:outline-none">
+          </div>
+          <p id="tokenErrorMsg" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 p-3 rounded-lg"></p>
+          <button type="submit" id="btnVerifyToken" class="w-full py-3.5 bg-amber-600 hover:bg-amber-700 text-white font-bold text-sm rounded-xl transition shadow">
+            Verifikasi Token & Mulai Ujian Sekarang
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 2: RUANG UJIAN FULL TEST (140 SOAL BERBASIS TIMER)   -->
+  <!-- ========================================================= -->
+  <section id="examRoomView" class="hidden flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+    <!-- Stepper Progres Section -->
+    <div class="bg-white rounded-xl border border-slate-200 p-3 mb-5 flex flex-wrap items-center justify-between gap-2 shadow-sm">
+      <div class="flex items-center gap-2 text-xs font-bold">
+        <span id="badgeSec1" class="px-3 py-1.5 rounded-lg bg-[#0F1E3D] text-white">1. Listening (50)</span>
+        <span class="text-slate-400">→</span>
+        <span id="badgeSec2" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-500">2. Structure (40)</span>
+        <span class="text-slate-400">→</span>
+        <span id="badgeSec3" class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-500">3. Reading (50)</span>
+      </div>
+      <div class="text-xs text-slate-600">
+        Terjawab di sesi ini: <strong id="answeredCounter" class="text-blue-700">0 / 50</strong>
+      </div>
+    </div>
+
+    <!-- Petunjuk Section Aktif -->
+    <div class="bg-white rounded-xl border border-slate-200 p-5 mb-5 shadow-sm">
+      <h2 id="sectionTitle" class="text-lg font-extrabold text-[#0F1E3D]">Section 1: Listening Comprehension</h2>
+      <p id="sectionDirections" class="text-xs text-slate-600 mt-1 leading-relaxed"></p>
+    </div>
+
+    <!-- Container Soal Dinamis -->
+    <div id="examContentContainer" class="space-y-6"></div>
+
+    <!-- Navigasi Bawah Section -->
+    <div class="mt-8 bg-white rounded-xl border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+      <p class="text-xs text-slate-500">Periksa kembali jawaban Anda sebelum melanjutkan ke bagian berikutnya.</p>
+      <button type="button" id="btnNextSection" onclick="confirmNextSection()" class="px-6 py-3 bg-[#0F1E3D] hover:bg-blue-900 text-white text-sm font-bold rounded-xl transition shadow">
+        Lanjut ke Section 2 (Structure) →
+      </button>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 3: LAYAR HASIL & REKAP SKOR TOEFL PBT                -->
+  <!-- ========================================================= -->
+  <section id="resultView" class="hidden flex-1 max-w-3xl w-full mx-auto px-4 py-10">
+    <div class="bg-white rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+      <div class="bg-[#0F1E3D] text-white p-6 text-center border-b-4 border-[#D4AF37]">
+        <p class="text-xs uppercase tracking-widest text-[#D4AF37] font-bold">Official Prediction Score Report</p>
+        <h2 class="text-2xl font-extrabold mt-1">Hasil TOEFL® PBT Prediction Test</h2>
+        <p id="resParticipantMeta" class="text-xs text-slate-300 mt-1"></p>
+      </div>
+
+      <div class="p-6 md:p-8 space-y-6">
+        <div class="bg-gradient-to-br from-blue-50 to-amber-50 border border-blue-200 rounded-2xl p-6 text-center">
+          <p class="text-xs uppercase tracking-wider font-bold text-slate-500">Total Skor Prediksi TOEFL PBT</p>
+          <p id="resTotalScore" class="text-5xl font-extrabold text-[#0F1E3D] my-2">0</p>
+          <p class="text-xs text-slate-600">Skala Penilaian Institutional TOEFL PBT (310 – 677)</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 text-center">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <p class="text-[11px] font-bold text-slate-500 uppercase">Listening</p>
+            <p id="resListeningScore" class="text-2xl font-extrabold text-slate-900 mt-1">0</p>
+            <p id="resListeningRaw" class="text-[11px] text-slate-500 mt-0.5">Benar: 0/50</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <p class="text-[11px] font-bold text-slate-500 uppercase">Structure</p>
+            <p id="resStructureScore" class="text-2xl font-extrabold text-slate-900 mt-1">0</p>
+            <p id="resStructureRaw" class="text-[11px] text-slate-500 mt-0.5">Benar: 0/40</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <p class="text-[11px] font-bold text-slate-500 uppercase">Reading</p>
+            <p id="resReadingScore" class="text-2xl font-extrabold text-slate-900 mt-1">0</p>
+            <p id="resReadingRaw" class="text-[11px] text-slate-500 mt-0.5">Benar: 0/50</p>
+          </div>
+        </div>
+
+        <div id="saveScoreStatus" class="text-xs text-center p-3 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 font-medium">
+          Menyimpan hasil ujian ke database Universal London English School...
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 pt-2">
+          <button onclick="window.print()" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold rounded-lg transition">
+            Cetak / Simpan PDF Hasil Sementara
+          </button>
+          <a href="https://wa.me/6285255889883" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg transition">
+            Konfirmasi Penerbitan Sertifikat ke Admin
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-4 mt-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+      <p><strong>Universal London English School (ULES)</strong> — Palopo, Sulawesi Selatan, Indonesia</p>
+      <p>Portal Resmi: toefl.dedibae.my.id • WhatsApp Admin: 0852-5588-9883</p>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- LOGIKA APLIKASI CLIENT-SIDE                               -->
+  <!-- ========================================================= -->
+  <script>
+    let activeParticipant = null;
+    let currentSection = 1; // 1 = Listening, 2 = Structure, 3 = Reading
+    let timerInterval = null;
+    let remainingSeconds = 0;
+
+    // Menyimpan jawaban peserta: { listening: {1: 'A'}, structure: {...}, reading: {...} }
+    const userAnswers = { listening: {}, structure: {}, reading: {} };
+    // Melacak audio yang sudah diputar
+    const playedAudios = {};
+
+    // Inisialisasi data jadwal & pengaturan saat halaman dimuat
+    document.addEventListener("DOMContentLoaded", () => {
+      loadInitialPortalData();
+    });
+
+    async function callApi(payload) {
+      const res = await fetch(APPS_SCRIPT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      });
+      return await res.json();
+    }
+
+    async function loadInitialPortalData() {
+      const selectEl = document.getElementById("regJadwal");
+      try {
+        const res = await callApi({ action: "getInitData" });
+        if (res.success) {
+          selectEl.innerHTML = '<option value="">-- Pilih Jadwal & Sesi Tes --</option>';
+          res.jadwal.forEach(item => {
+            const opt = document.createElement("option");
+            opt.value = item.id;
+            opt.dataset.label = item.label;
+            opt.disabled = !item.isOpen;
+            opt.textContent = item.isOpen
+              ? `${item.label} (Sisa Kuota: ${item.sisaKuota})`
+              : `${item.label} — PENUH / TUTUP`;
+            selectEl.appendChild(opt);
+          });
+
+          if (res.settings) {
+            if (res.settings.BIAYA_TES) document.getElementById("displayBiaya").textContent = res.settings.BIAYA_TES;
+            if (res.settings.NAMA_BANK) document.getElementById("displayBank").textContent = res.settings.NAMA_BANK;
+            if (res.settings.NO_REKENING) document.getElementById("displayNoRek").textContent = res.settings.NO_REKENING;
+            if (res.settings.ATAS_NAMA_REKENING) document.getElementById("displayAtasNama").textContent = res.settings.ATAS_NAMA_REKENING;
+          }
+        }
+      } catch (err) {
+        selectEl.innerHTML = '<option value="JDW-05" data-label="JDW-05 | Setiap Saat">JDW-05 | Setiap Saat (Mode Offline/Cadangan)</option>';
+      }
+    }
+
+    function switchPortalTab(tab) {
+      const isReg = tab === "register";
+      document.getElementById("registerPanel").classList.toggle("hidden", !isReg);
+      document.getElementById("examLoginPanel").classList.toggle("hidden", isReg);
+
+      document.getElementById("tabBtnReg").className = isReg
+        ? "py-3 px-4 rounded-lg text-sm font-bold transition bg-[#0F1E3D] text-white shadow"
+        : "py-3 px-4 rounded-lg text-sm font-bold transition text-slate-600 hover:text-slate-900";
+
+      document.getElementById("tabBtnExam").className = !isReg
+        ? "py-3 px-4 rounded-lg text-sm font-bold transition bg-[#0F1E3D] text-white shadow"
+        : "py-3 px-4 rounded-lg text-sm font-bold transition text-slate-600 hover:text-slate-900";
+    }
+
+    function copyRekening(btn) {
+      const noRek = document.getElementById("displayNoRek").textContent.trim();
+      navigator.clipboard.writeText(noRek);
+      const orig = btn.textContent;
+      btn.textContent = "Tersalin ✓";
+      setTimeout(() => (btn.textContent = orig), 2000);
+    }
+
+    async function handleRegisterSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById("btnSubmitReg");
+      btn.disabled = true;
+      btn.textContent = "Memproses Pendaftaran...";
+
+      const selectEl = document.getElementById("regJadwal");
+      const selectedOpt = selectEl.options[selectEl.selectedIndex];
+
+      const data = {
+        nama: document.getElementById("regNama").value.trim(),
+        ttl: document.getElementById("regTtl").value.trim(),
+        nik: document.getElementById("regNik").value.trim(),
+        wa: document.getElementById("regWa").value.trim(),
+        email: document.getElementById("regEmail").value.trim(),
+        instansi: document.getElementById("regInstansi").value.trim(),
+        jadwalId: selectEl.value,
+        jadwal: selectedOpt ? selectedOpt.dataset.label : ""
+      };
+
+      try {
+        const res = await callApi({ action: "register", data });
+        if (res.success) {
+          document.getElementById("successRegNo").textContent = res.regNo;
+          document.getElementById("btnConfirmWa").href = res.waUrl;
+          document.getElementById("regSuccessBox").classList.remove("hidden");
+          document.getElementById("regForm").reset();
+          loadInitialPortalData();
+        } else {
+          alert(res.message || "Pendaftaran gagal.");
+        }
+      } catch (err) {
+        alert("Terjadi gangguan koneksi ke server. Silakan coba lagi.");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Daftar & Dapatkan Nomor Registrasi";
+      }
+    }
+
+    async function handleVerifyToken(e) {
+      e.preventDefault();
+      const regNo = document.getElementById("inputTokenReg").value.trim().toUpperCase();
+      const errBox = document.getElementById("tokenErrorMsg");
+      const btn = document.getElementById("btnVerifyToken");
+
+      errBox.classList.add("hidden");
+      btn.disabled = true;
+      btn.textContent = "Memverifikasi Status Peserta...";
+
+      try {
+        const res = await callApi({ action: "verifyToken", regNo });
+        if (res.success) {
+          activeParticipant = res.participant;
+          startExamSession();
+        } else {
+          errBox.textContent = res.message;
+          errBox.classList.remove("hidden");
+        }
+      } catch (err) {
+        errBox.textContent = "Gagal terhubung ke server verifikasi. Periksa koneksi internet Anda.";
+        errBox.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Verifikasi Token & Mulai Ujian Sekarang";
+      }
+    }
+
+    // =========================================================
+    // MESIN UJIAN TOEFL PBT (LISTENING -> STRUCTURE -> READING)
+    // =========================================================
+    function startExamSession() {
+      document.getElementById("portalView").classList.add("hidden");
+      document.getElementById("backToPortfolioLink").classList.add("hidden");
+      document.getElementById("examHeaderStatus").classList.remove("hidden");
+      document.getElementById("examHeaderStatus").classList.add("flex");
+      document.getElementById("headerParticipantName").textContent = activeParticipant.nama;
+      document.getElementById("headerParticipantReg").textContent = activeParticipant.regNo;
+
+      document.getElementById("examRoomView").classList.remove("hidden");
+      loadSection(1);
+    }
+
+    function loadSection(secNum) {
+      currentSection = secNum;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+      // Update Stepper Badges
+      [1, 2, 3].forEach(n => {
+        const badge = document.getElementById(`badgeSec${n}`);
+        if (n === secNum) {
+          badge.className = "px-3 py-1.5 rounded-lg bg-[#0F1E3D] text-white";
+        } else if (n < secNum) {
+          badge.className = "px-3 py-1.5 rounded-lg bg-emerald-100 text-emerald-800";
+        } else {
+          badge.className = "px-3 py-1.5 rounded-lg bg-slate-100 text-slate-500";
+        }
+      });
+
+      const container = document.getElementById("examContentContainer");
+      container.innerHTML = "";
+
+      if (secNum === 1) {
+        // LISTENING
+        const secData = TOEFL_EXAM_DATA.listening;
+        document.getElementById("sectionTitle").textContent = secData.title;
+        document.getElementById("sectionDirections").textContent = secData.directions;
+        document.getElementById("btnNextSection").textContent = "Selesai Listening → Lanjut ke Section 2 (Structure)";
+        startTimer(secData.durationMinutes * 60);
+
+        secData.audioBlocks.forEach(block => {
+          const blockCard = document.createElement("div");
+          blockCard.className = "bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4";
+
+          const directAudioSrc = `https://docs.google.com/uc?export=download&id=${block.driveId}`;
+          const previewDriveSrc = `https://drive.google.com/file/d/${block.driveId}/preview`;
+
+          blockCard.innerHTML = `
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <h3 class="text-sm font-extrabold text-[#0F1E3D]">🎧 ${block.label}</h3>
+                <span id="status-${block.id}" class="text-[11px] font-bold px-2.5 py-0.5 rounded bg-amber-100 text-amber-800">Siap Diputar (1x Kesempatan)</span>
+              </div>
+              <p class="text-xs text-slate-600 mb-3">${block.instruction}</p>
+              <audio id="player-${block.id}" controls controlsList="nodownload noplaybackrate" class="w-full h-10"
+                onplay="handleAudioPlay('${block.id}')"
+                onended="handleAudioEnded('${block.id}')">
+                <source src="${directAudioSrc}" type="audio/mpeg">
+              </audio>
+              <div class="mt-2 text-right">
+                <a href="${previewDriveSrc}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-blue-700 hover:underline">
+                  Audio tidak berbunyi? Buka pemutar cadangan Google Drive ↗
+                </a>
+              </div>
+            </div>
+          `;
+
+          const qList = secData.questions.filter(q => q.no >= block.range[0] && q.no <= block.range[1]);
+          qList.forEach(q => {
+            blockCard.appendChild(renderQuestionCard("listening", q));
+          });
+
+          container.appendChild(blockCard);
+        });
+      } else if (secNum === 2) {
+        // STRUCTURE & WRITTEN EXPRESSION
+        const secData = TOEFL_EXAM_DATA.structure;
+        document.getElementById("sectionTitle").textContent = secData.title;
+        document.getElementById("sectionDirections").textContent = secData.directions;
+        document.getElementById("btnNextSection").textContent = "Selesai Structure → Lanjut ke Section 3 (Reading)";
+        startTimer(secData.durationMinutes * 60);
+
+        const part1Header = document.createElement("div");
+        part1Header.className = "bg-slate-800 text-white px-4 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider";
+        part1Header.textContent = "Part A: Structure (Questions 1–15) — Choose the word or phrase that best completes the sentence.";
+        container.appendChild(part1Header);
+
+        secData.questions.filter(q => q.no <= 15).forEach(q => {
+          container.appendChild(renderQuestionCard("structure", q));
+        });
+
+        const part2Header = document.createElement("div");
+        part2Header.className = "bg-slate-800 text-white px-4 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider mt-6";
+        part2Header.textContent = "Part B: Written Expression (Questions 16–40) — Identify the one underlined word or phrase that must be changed.";
+        container.appendChild(part2Header);
+
+        secData.questions.filter(q => q.no >= 16).forEach(q => {
+          container.appendChild(renderQuestionCard("structure", q));
+        });
+      } else if (secNum === 3) {
+        // READING COMPREHENSION (SPLIT SCREEN PER PASSAGE)
+        const secData = TOEFL_EXAM_DATA.reading;
+        document.getElementById("sectionTitle").textContent = secData.title;
+        document.getElementById("sectionDirections").textContent = secData.directions;
+        document.getElementById("btnNextSection").textContent = "Selesai & Kirim Seluruh Jawaban Ujian ✓";
+        startTimer(secData.durationMinutes * 60);
+
+        secData.passages.forEach(passage => {
+          const wrapper = document.createElement("div");
+          wrapper.className = "bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12";
+
+          // Kolom Kiri: Teks Bacaan (Sticky di Layar Besar)
+          const leftCol = document.createElement("div");
+          leftCol.className = "lg:col-span-6 bg-slate-50 p-5 border-b lg:border-b-0 lg:border-r border-slate-200 lg:max-h-[75vh] lg:overflow-y-auto";
+          leftCol.innerHTML = `
+            <h3 class="text-sm font-extrabold text-[#0F1E3D] uppercase tracking-wider mb-3 pb-2 border-b border-slate-200">${passage.title}</h3>
+            <div class="passage-font text-sm text-slate-800 leading-relaxed space-y-3">
+              ${passage.lines.map(p => `<p class="indent-6">${p}</p>`).join("")}
+            </div>
+          `;
+
+          // Kolom Kanan: Pertanyaan untuk Bacaan Tersebut
+          const rightCol = document.createElement("div");
+          rightCol.className = "lg:col-span-6 p-5 space-y-4 lg:max-h-[75vh] lg:overflow-y-auto";
+
+          const pQuestions = secData.questions.filter(q => q.passageId === passage.id);
+          pQuestions.forEach(q => {
+            rightCol.appendChild(renderQuestionCard("reading", q));
+          });
+
+          wrapper.appendChild(leftCol);
+          wrapper.appendChild(rightCol);
+          container.appendChild(wrapper);
+        });
       }
 
-      frame.addEventListener('load', hideLoader);
+      updateAnsweredCounter();
+    }
 
-      // Pengaman jika koneksi lambat, hilangkan overlay maksimal dalam 4 detik
-      setTimeout(hideLoader, 4000);
-    })();
+    function renderQuestionCard(sectionKey, q) {
+      const card = document.createElement("div");
+      card.className = "p-4 rounded-xl border border-slate-200 bg-slate-50/50 hover:border-blue-300 transition";
+
+      const letters = ["A", "B", "C", "D"];
+      const promptHtml = q.htmlPrompt
+        ? `<p class="text-sm text-slate-900 font-medium mb-3 leading-relaxed"><span class="font-extrabold text-[#0F1E3D] mr-1.5">${q.no}.</span> ${q.htmlPrompt}</p>`
+        : q.prompt
+        ? `<p class="text-sm text-slate-900 font-medium mb-3 leading-relaxed"><span class="font-extrabold text-[#0F1E3D] mr-1.5">${q.no}.</span> ${q.prompt}</p>`
+        : `<p class="text-xs font-extrabold text-[#0F1E3D] mb-2">Question ${q.no}</p>`;
+
+      const optionsHtml = q.options.map((optText, idx) => {
+        const letter = letters[idx];
+        const checked = userAnswers[sectionKey][q.no] === letter ? "checked" : "";
+        return `
+          <label class="flex items-start gap-2.5 p-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 cursor-pointer text-sm">
+            <input type="radio" name="${sectionKey}_q_${q.no}" value="${letter}" ${checked}
+              onchange="recordAnswer('${sectionKey}', ${q.no}, '${letter}')"
+              class="mt-1 accent-[#0F1E3D]">
+            <span><strong class="text-slate-700">(${letter})</strong> ${optText}</span>
+          </label>
+        `;
+      }).join("");
+
+      card.innerHTML = `${promptHtml}<div class="space-y-1">${optionsHtml}</div>`;
+      return card;
+    }
+
+    function recordAnswer(sectionKey, qNo, letter) {
+      userAnswers[sectionKey][qNo] = letter;
+      updateAnsweredCounter();
+    }
+
+    function updateAnsweredCounter() {
+      const map = { 1: ["listening", 50], 2: ["structure", 40], 3: ["reading", 50] };
+      const [key, total] = map[currentSection];
+      const count = Object.keys(userAnswers[key]).length;
+      document.getElementById("answeredCounter").textContent = `${count} / ${total}`;
+    }
+
+    function handleAudioPlay(blockId) {
+      const statusEl = document.getElementById(`status-${blockId}`);
+      if (statusEl) {
+        statusEl.textContent = "Sedang Diputar...";
+        statusEl.className = "text-[11px] font-bold px-2.5 py-0.5 rounded bg-blue-600 text-white";
+      }
+    }
+
+    function handleAudioEnded(blockId) {
+      playedAudios[blockId] = true;
+      const player = document.getElementById(`player-${blockId}`);
+      const statusEl = document.getElementById(`status-${blockId}`);
+      if (player) {
+        player.pause();
+        player.currentTime = 0;
+        player.classList.add("opacity-50", "pointer-events-none");
+      }
+      if (statusEl) {
+        statusEl.textContent = "Selesai Diputar (Terkunci)";
+        statusEl.className = "text-[11px] font-bold px-2.5 py-0.5 rounded bg-slate-200 text-slate-600";
+      }
+    }
+
+    function startTimer(seconds) {
+      clearInterval(timerInterval);
+      remainingSeconds = seconds;
+      renderTimerText();
+
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        renderTimerText();
+        if (remainingSeconds <= 0) {
+          clearInterval(timerInterval);
+          alert("Waktu untuk bagian ini telah habis. Sistem otomatis melanjutkan.");
+          advanceSection();
+        }
+      }, 1000);
+    }
+
+    function renderTimerText() {
+      const mins = Math.floor(Math.max(0, remainingSeconds) / 60);
+      const secs = Math.max(0, remainingSeconds) % 60;
+      document.getElementById("timerDisplay").textContent =
+        `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+
+    function confirmNextSection() {
+      const msg = currentSection < 3
+        ? "Apakah Anda yakin ingin mengakhiri bagian ini dan lanjut ke bagian berikutnya? Anda tidak dapat kembali ke bagian sebelumnya."
+        : "Apakah Anda yakin ingin menyelesaikan ujian dan mengirimkan seluruh jawaban sekarang?";
+      if (confirm(msg)) {
+        advanceSection();
+      }
+    }
+
+    function advanceSection() {
+      if (currentSection === 1) {
+        loadSection(2);
+      } else if (currentSection === 2) {
+        loadSection(3);
+      } else {
+        finishAndGradeExam();
+      }
+    }
+
+    async function finishAndGradeExam() {
+      clearInterval(timerInterval);
+      document.getElementById("examRoomView").classList.add("hidden");
+      document.getElementById("examHeaderStatus").classList.add("hidden");
+      document.getElementById("resultView").classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+      // Hitung jawaban benar setiap bagian
+      let rawL = 0;
+      TOEFL_EXAM_DATA.listening.questions.forEach(q => {
+        if (userAnswers.listening[q.no] === q.answer) rawL++;
+      });
+
+      let rawS = 0;
+      TOEFL_EXAM_DATA.structure.questions.forEach(q => {
+        if (userAnswers.structure[q.no] === q.answer) rawS++;
+      });
+
+      let rawR = 0;
+      TOEFL_EXAM_DATA.reading.questions.forEach(q => {
+        if (userAnswers.reading[q.no] === q.answer) rawR++;
+      });
+
+      const scores = calculateTOEFLScores(rawL, rawS, rawR);
+
+      document.getElementById("resParticipantMeta").textContent =
+        `${activeParticipant.nama} (${activeParticipant.regNo}) • ${activeParticipant.instansi}`;
+      document.getElementById("resTotalScore").textContent = scores.total;
+      document.getElementById("resListeningScore").textContent = scores.listening;
+      document.getElementById("resListeningRaw").textContent = `Benar: ${rawL} / 50`;
+      document.getElementById("resStructureScore").textContent = scores.structure;
+      document.getElementById("resStructureRaw").textContent = `Benar: ${rawS} / 40`;
+      document.getElementById("resReadingScore").textContent = scores.reading;
+      document.getElementById("resReadingRaw").textContent = `Benar: ${rawR} / 50`;
+
+      // Kirim hasil ke Google Sheets
+      const statusBox = document.getElementById("saveScoreStatus");
+      try {
+        const res = await callApi({
+          action: "submitExam",
+          data: {
+            regNo: activeParticipant.regNo,
+            listeningScore: scores.listening,
+            structureScore: scores.structure,
+            readingScore: scores.reading,
+            totalScore: scores.total
+          }
+        });
+        if (res.success) {
+          statusBox.textContent = "✓ Skor dan status kehadiran Anda telah resmi tersimpan di database Universal London English School (ULES).";
+        } else {
+          statusBox.textContent = "Peringatan penyimpanan otomatis: " + res.message;
+        }
+      } catch (err) {
+        statusBox.textContent = "Koneksi terputus saat menyimpan otomatis. Harap screenshot halaman ini sebagai bukti skor Anda ke Admin ULES.";
+      }
+    }
   </script>
 </body>
 </html>
