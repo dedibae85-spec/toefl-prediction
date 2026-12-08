@@ -1,5 +1,140 @@
 <!DOCTYPE html>
 <html lang="id">
-<head><meta charset="UTF-8"><title>TOEFL Prediction Test</title></head>
-<body><h1>TOEFL PBT Prediction Test Portal — Segera Hadir</h1></body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Pendaftaran Resmi TOEFL PBT Prediction Test — Universal London English School (ULES)</title>
+  <meta name="description" content="Portal Pendaftaran Resmi TOEFL PBT Prediction Test - Universal London English School (ULES), Palopo." />
+
+  <!-- Open Graph / Preview WhatsApp & Media Sosial -->
+  <meta property="og:title" content="Pendaftaran Resmi TOEFL PBT Prediction Test — ULES" />
+  <meta property="og:description" content="Formulir pendaftaran resmi TOEFL PBT Prediction Test Universal London English School (ULES). Izin Kemenkumham & NPSN K5668905." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://toefl.dedibae.my.id/" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #102A43;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    /* Layar Loading Awal Sebelum Iframe Selesai Dimuat */
+    #loader {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0B192C 0%, #1B365D 100%);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 24px;
+      transition: opacity 0.4s ease, visibility 0.4s ease;
+    }
+
+    #loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border: 4px solid rgba(212, 175, 55, 0.25);
+      border-top-color: #D4AF37;
+      border-radius: 50%;
+      animation: spin 0.9s linear infinite;
+      margin-bottom: 18px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .loader-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .loader-sub {
+      font-size: 13px;
+      color: #D9E2EC;
+      margin-bottom: 20px;
+    }
+
+    .fallback-link {
+      font-size: 12px;
+      color: #E2C044;
+      text-decoration: underline;
+      opacity: 0.9;
+    }
+
+    /* Frame Utama Layar Penuh */
+    #appFrame {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      background-color: #F0F4F8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Indikator Loading -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <div class="loader-title">UNIVERSAL LONDON ENGLISH SCHOOL (ULES)</div>
+    <div class="loader-sub">Memuat Formulir Pendaftaran TOEFL PBT Prediction Test...</div>
+    <a
+      class="fallback-link"
+      href="https://script.google.com/macros/s/AKfycbz3Jgfm_bbrSsm92qWK9GyeYJIaQug3DxcNoW3msUAqIqivlEijo-4lioUGFlEa1PUl/exec"
+      rel="noopener noreferrer"
+    >
+      Klik di sini jika halaman tidak terbuka otomatis
+    </a>
+  </div>
+
+  <!-- Embed Google Apps Script Web App -->
+  <iframe
+    id="appFrame"
+    src="https://script.google.com/macros/s/AKfycbz3Jgfm_bbrSsm92qWK9GyeYJIaQug3DxcNoW3msUAqIqivlEijo-4lioUGFlEa1PUl/exec"
+    title="Formulir Pendaftaran TOEFL PBT Prediction Test - ULES"
+    allow="clipboard-write"
+    loading="eager"
+  ></iframe>
+
+  <script>
+    (function () {
+      const loader = document.getElementById('loader');
+      const frame = document.getElementById('appFrame');
+
+      function hideLoader() {
+        loader.classList.add('hidden');
+      }
+
+      frame.addEventListener('load', hideLoader);
+
+      // Pengaman jika koneksi lambat, hilangkan overlay maksimal dalam 4 detik
+      setTimeout(hideLoader, 4000);
+    })();
+  </script>
+</body>
 </html>
