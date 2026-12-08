@@ -249,7 +249,7 @@
           <button onclick="window.print()" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold rounded-lg transition">
             Cetak / Simpan PDF Hasil Sementara
           </button>
-          <a href="https://wa.me/6285255889883" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg transition">
+          <a id="btnCertConfirmWa" href="https://api.whatsapp.com/send?phone=6285255889883" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-lg transition">
             Konfirmasi Penerbitan Sertifikat ke Admin
           </a>
         </div>
@@ -691,6 +691,22 @@
       document.getElementById("resStructureRaw").textContent = `Benar: ${rawS} / 40`;
       document.getElementById("resReadingScore").textContent = scores.reading;
       document.getElementById("resReadingRaw").textContent = `Benar: ${rawR} / 50`;
+
+      // Susun pesan otomatis konfirmasi sertifikat ke WhatsApp Admin ULES
+      const waMessage =
+        `Halo Admin Universal London English School (ULES),\n\n` +
+        `Saya telah menyelesaikan *TOEFL® PBT Prediction Test* dan memohon penerbitan sertifikat resmi dengan rincian berikut:\n\n` +
+        `• *No. Registrasi:* ${activeParticipant.regNo}\n` +
+        `• *Nama Lengkap:* ${activeParticipant.nama}\n` +
+        `• *Asal Instansi:* ${activeParticipant.instansi}\n` +
+        `• *Skor Listening:* ${scores.listening} (${rawL}/50)\n` +
+        `• *Skor Structure:* ${scores.structure} (${rawS}/40)\n` +
+        `• *Skor Reading:* ${scores.reading} (${rawR}/50)\n` +
+        `• *TOTAL SKOR TOEFL PBT:* *${scores.total}*\n\n` +
+        `Terima kasih.`;
+
+      const waUrl = `https://api.whatsapp.com/send?phone=6285255889883&text=${encodeURIComponent(waMessage)}`;
+      document.getElementById("btnCertConfirmWa").href = waUrl;
 
       // Kirim hasil ke Google Sheets
       const statusBox = document.getElementById("saveScoreStatus");
